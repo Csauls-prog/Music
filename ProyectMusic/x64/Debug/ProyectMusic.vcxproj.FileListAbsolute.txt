@@ -1,0 +1,4 @@
+C:\Users\cshoc\Documents\UMG\Tercer Semestre UMG\progra\ProyectMusic\ProyectMusic\x64\Debug\ProyectMusic.vcxproj.AssemblyReference.cache
+C:\Users\cshoc\Documents\UMG\Tercer Semestre UMG\progra\ProyectMusic\ProyectMusic\x64\Debug\ProyectMusic.Music.resources
+C:\Users\cshoc\Documents\UMG\Tercer Semestre UMG\progra\ProyectMusic\ProyectMusic\x64\Debug\ProyectMusic.vcxproj.GenerateResource.cache
+C:\Users\cshoc\Documents\UMG\Tercer Semestre UMG\progra\ProyectMusic\ProyectMusic\x64\Debug\ProyectM.BA88CBE6.Up2Date
